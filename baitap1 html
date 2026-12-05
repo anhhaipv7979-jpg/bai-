@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <tittle>Giới thiệu bản thân</tittle>
+</head>
+<body>
+      <h1>Giới thiệu bản thân</h1>
+      <P>Họ và tên: Nguyễn Văn A</P>
+      <p>Lớp: 12A1</p>
+      <p>Sở thích: Nghe nhạc , xem phim , du lịch</p>
+      <h2>Giới thiệu bạn bè</h2>
+      <a href="https://www.facebook.com/">Bạn thứ nhất</a><br>
+      <a href="https://www.facebook.com/">Bạn thứ hai</a><br>
+      <a href="https//www.facebook.com/">Bạn thứ ba</a>
+</body>
+</html>
